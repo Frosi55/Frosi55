@@ -14,9 +14,3 @@ I build simple, useful Windows tools and web apps, with English and Arabic speak
 
 ### 📫 Find me
 [X @Dev_Frosi](https://x.com/Dev_Frosi) · [Instagram @xgaaw](https://instagram.com/xgaaw)
-
-<div dir="rtl">
-
-**بالعربي:** أنا فروسي، أسوي برامج ويندوز ومواقع بسيطة تفيدك. جرّب مشاريعي، وإذا عندك فكرة أو ملاحظة كلمني 🤍
-
-</div>
